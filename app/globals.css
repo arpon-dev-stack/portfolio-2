@@ -638,20 +638,18 @@ button, input, textarea { font: inherit; }
     margin-top: 16px;
   }
 .hero-ref-backdrop {
+  position: absolute;
   z-index: 0;
   top: 32px;
   left: 50%;
-  width: 100%;
   transform: translateX(-50%);
+
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
   font-size: clamp(76px, 17vw, 128px);
   letter-spacing: -.105em;
-  text-align: justify;
-}
-
-.hero-ref-backdrop::after {
-  content: "";
-  display: inline-block;
-  width: 100%;
 }
   .hero-ref-portrait {
     position: relative;
