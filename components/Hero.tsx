@@ -21,8 +21,11 @@ export default function Hero() {
       </div>
 
       <div className="hero-ref-stage" aria-label="Arpon Das portfolio introduction">
-        <p className="hero-ref-backdrop" aria-hidden="true">PORTFOLIO</p>
-        <div className="hero-ref-portrait">
+        <p className="hero-ref-backdrop" aria-hidden="true">
+  {"PORTFOLIO".split("").map((letter, i) => (
+    <span key={i}>{letter}</span>
+  ))}
+</p>        <div className="hero-ref-portrait">
           <Image
             src="/arpon-hero.png"
             alt="Portrait of Arpon Das"
